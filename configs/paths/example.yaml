@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - _self_
+
+base_mimic: "/root/autodl-tmp/data/mimic-iv-ext/"
+# base_models: ""
+lab_test_mapping_path: "/root/autodl-tmp/data/mimic-iv-ext/lab_test_mapping.pkl"
+local_logging_dir: "./new_logs"

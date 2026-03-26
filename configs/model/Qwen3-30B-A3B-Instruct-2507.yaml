@@ -1,0 +1,23 @@
+# @package _global_
+defaults:
+  - _self_
+
+openai_api_key: 
+model_name: Qwen3-30B-A3B-Instruct-2507
+base_models: Qwen3-30B-A3B-Instruct-2507
+tokenizer_path: /root/autodl-tmp/model/Qwen3-30B-A3B-Instruct-2507
+max_context_length: 8192
+exllama: False
+
+system_tag_start: "<|im_start|>system\n"
+system_tag_end: "<|im_end|>\n"
+
+user_tag_start: "<|im_start|>user\n"
+user_tag_end: "<|im_end|>\n"
+
+ai_tag_start: "<|im_start|>assistant\n"
+ai_tag_end: "<|im_end|>\n"
+
+stop_words:
+ - "<|im_end|>"
+ - "<|endoftext|>"

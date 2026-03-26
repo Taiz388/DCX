@@ -1,0 +1,2 @@
+Experiment,Num Cases,Strict Diagnosis Accuracy,Gracious Diagnosis Accuracy,PE Agreement,Laboratory-set F1,Imaging-set F1,Action-order Concordance,Rounds,Invalid Tools,Unnecessary Laboratory Tests,Unnecessary Imaging,Action Parsing,Diagnosis Parsing,Treatment Parsing,PE Timing Score,Lab Adherence Score,Imaging Adherence Score,Guideline Adherence Score
+dxevolve,400,0.8725,0.8725,0.9675,0.16580648835941922,0.6373219696969689,0.9283333333333335,5.06,0.345,3.295,0.41,1.0,0.0775,0.0075,96.0,82.66666666666666,72.5,83.72222222222217

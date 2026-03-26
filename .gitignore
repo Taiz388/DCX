@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.DS_Store
+tmp_fig_550*.jpg

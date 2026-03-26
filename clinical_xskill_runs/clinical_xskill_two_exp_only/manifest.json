@@ -1,0 +1,14 @@
+{
+  "suite_name": "clinical_xskill_two_exp_only",
+  "suite_dir": "./clinical_xskill_runs/clinical_xskill_two_exp_only",
+  "split_index": 2000,
+  "test_num": 400,
+  "experiments": {
+    "dxevolve": {
+      "label": "DxEvolve",
+      "mode": "baseline",
+      "results_path": "./clinical_xskill_runs/clinical_xskill_two_exp_only/dxevolve/results.pkl",
+      "run_dir": "./clinical_xskill_runs/clinical_xskill_two_exp_only/dxevolve"
+    }
+  }
+}
